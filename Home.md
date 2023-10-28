@@ -1,4 +1,5 @@
 ## Challenge 1 - Grid
+Tijdens de CSS Challenge met Sanne hebben we het gehad over grids. Hier hebben we een opdracht gedaan en verschillende dingen gedaan met grids.
 Bekijk de [CodePen](https://codepen.io/maaike-verplancke/pen/vYvRqNW) van mijn oefening
 <img width="900" alt="Scherm­afbeelding 2023-10-28 om 16 32 51" src="https://github.com/Maaike0904/css-challenges/assets/112861144/ac9b4c48-0673-473c-a835-b0241a84d890">
 
@@ -10,4 +11,6 @@ Bekijk de [CodePen](https://codepen.io/maaike-verplancke/pen/vYvRqNW) van mijn o
 
 
 ## Challenge 2 - Gradients
+Met de 2e CSS challenge hebben we vlaggen gemaakt met CSS gradients. Hierin hebben we gespeeld met linear gradients, radial gradients en 
 Bekijk de [CodePen](https://codepen.io/maaike-verplancke/pen/mdaGxqO) van mijn oefening
+<img width="1143" alt="Scherm­afbeelding 2023-10-28 om 16 39 37" src="https://github.com/Maaike0904/css-challenges/assets/112861144/e9675358-f3a1-43f7-9892-3d977f583a82">
