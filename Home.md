@@ -9,8 +9,7 @@ Bekijk de [CodePen](https://codepen.io/maaike-verplancke/pen/vYvRqNW) van mijn o
 ![WhatsApp Image 2023-10-28 at 16 36 20](https://github.com/Maaike0904/css-challenges/assets/112861144/9aa61293-de76-4197-b747-3b240818f68e)
 ![WhatsApp Image 2023-10-05 at 10 16 33](https://github.com/Maaike0904/css-challenges/assets/112861144/7b8f5729-7e04-40a1-b2a7-5461d777ee8f)
 
-
 ## Challenge 2 - Gradients
-Met de 2e CSS challenge hebben we vlaggen gemaakt met CSS gradients. Hierin hebben we gespeeld met linear gradients, radial gradients en 
+Met de 2e CSS challenge hebben we vlaggen gemaakt met CSS gradients. Hierin hebben we gespeeld met linear gradients, radial gradients en conic gradients. Daarnaast hebben we ook geëxperimenteerd met kleuren in oklch.
 Bekijk de [CodePen](https://codepen.io/maaike-verplancke/pen/mdaGxqO) van mijn oefening
 <img width="1143" alt="Scherm­afbeelding 2023-10-28 om 16 39 37" src="https://github.com/Maaike0904/css-challenges/assets/112861144/e9675358-f3a1-43f7-9892-3d977f583a82">
