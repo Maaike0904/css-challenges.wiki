@@ -1,9 +1,13 @@
 ## Challenge 1 - Grid
 Bekijk de [CodePen](https://codepen.io/maaike-verplancke/pen/vYvRqNW) van mijn oefening
-### Aantekeningen
+<img width="900" alt="Scherm­afbeelding 2023-10-28 om 16 32 51" src="https://github.com/Maaike0904/css-challenges/assets/112861144/ac9b4c48-0673-473c-a835-b0241a84d890">
 
+### Aantekeningen
+![WhatsApp Image 2023-10-28 at 16 36 20](https://github.com/Maaike0904/css-challenges/assets/112861144/298d807c-ce6b-405d-b1c0-9c88baf4a705)
+![WhatsApp Image 2023-10-28 at 16 36 20](https://github.com/Maaike0904/css-challenges/assets/112861144/e99a13fb-3765-4b61-857e-de72fc31486d)
+![WhatsApp Image 2023-10-28 at 16 36 20](https://github.com/Maaike0904/css-challenges/assets/112861144/9aa61293-de76-4197-b747-3b240818f68e)
+![WhatsApp Image 2023-10-05 at 10 16 33](https://github.com/Maaike0904/css-challenges/assets/112861144/7b8f5729-7e04-40a1-b2a7-5461d777ee8f)
 
 
 ## Challenge 2 - Gradients
 Bekijk de [CodePen](https://codepen.io/maaike-verplancke/pen/mdaGxqO) van mijn oefening
-### Aantekeningen
