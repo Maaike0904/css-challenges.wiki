@@ -9,7 +9,48 @@ Bekijk de [CodePen](https://codepen.io/maaike-verplancke/pen/vYvRqNW) van mijn o
 ![WhatsApp Image 2023-10-28 at 16 36 20](https://github.com/Maaike0904/css-challenges/assets/112861144/9aa61293-de76-4197-b747-3b240818f68e)
 ![WhatsApp Image 2023-10-05 at 10 16 33](https://github.com/Maaike0904/css-challenges/assets/112861144/7b8f5729-7e04-40a1-b2a7-5461d777ee8f)
 
+### Wat ik heb opgestoken van de Grid challenge
+Wat ik nieuw heb geleerd:
+*  grid-auto-flow:dense;
+*  grid-template-columns:repeat(**auto-fit, minmax**(200px, 1fr));
+*  grid-column:span 2;
+
+Ik heb een opfrisser gehad wat betreft:
+* grid-template-columns
+* grid-template-rows
+* grid-column-start:
+* grid-template-columns: **repeat**(2, 18em);
+* grid-row-start
+
 ## Challenge 2 - Gradients
 Met de 2e CSS challenge hebben we vlaggen gemaakt met CSS gradients. Hierin hebben we gespeeld met linear gradients, radial gradients en conic gradients. Daarnaast hebben we ook geëxperimenteerd met kleuren in oklch.
 Bekijk de [CodePen](https://codepen.io/maaike-verplancke/pen/mdaGxqO) van mijn oefening
 <img width="1143" alt="Scherm­afbeelding 2023-10-28 om 16 39 37" src="https://github.com/Maaike0904/css-challenges/assets/112861144/e9675358-f3a1-43f7-9892-3d977f583a82">
+
+### Wat ik heb opgestoken van de Gradient challenge
+Wat ik nieuw heb geleerd:
+*  background-image: linear-gradient (in oklch, var(--rood) calc(100% / 3)), var(--wit) calc(100% / 3) calc(100% / 3 * 2), var(--rood) calc(100% / 3 * 2);
+* background-image:
+		linear-gradient(
+		90deg,
+		transparent 30%,
+		var(--geel)30% 50%,
+		transparent 50%
+	);
+* 	background-image:
+	conic-gradient(
+		from -45deg,
+	var(--wit) 135deg,
+	var(--rood) 135deg 270deg,
+	var(--donkerblauw) 270deg
+	)
+* 	content: "☠";
+* 	background-image:
+		radial-gradient(
+		var(--rood)30%,
+		var(--wit)30%
+		)
+
+Ik heb een opfrisser gehad wat betreft:
+* Oklch kleuren
+* Radial gradient
