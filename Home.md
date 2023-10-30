@@ -69,3 +69,10 @@ Wat ik nieuw heb geleerd:
 Ik heb een opfrisser gehad wat betreft:
 * Oklch kleuren
 * Radial gradient
+
+### Links
+* https://a.singlediv.com/ voor inspiratie. Dit zijn allemaal animaties in 1 div gemaakt.
+* https://projects.verou.me/css3patterns/ CSS patronen gallerij van Lea Verou die je kunt kopieren en plakken.
+* https://css-pattern.com/ CSS patronen van Afif Temani
+* https://cssgradient.io/ Gradient generator
+
