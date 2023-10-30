@@ -12,7 +12,7 @@ Bekijk de [CodePen](https://codepen.io/maaike-verplancke/pen/vYvRqNW) van mijn o
 ### Wat ik heb opgestoken van de Grid challenge
 Wat ik nieuw heb geleerd:
 *  grid-auto-flow:dense;
-*  grid-template-columns:repeat(**auto-fit, minmax**(200px, 1fr));
+*  grid-template-columns:repeat(**auto-fit, minmax**(200px, 1fr)); > Bij deze regel heb ik deze bron gebruikt (Die Sanne heeft aangedragen):https://css-tricks.com/auto-sizing-columns-css-grid-auto-fill-vs-auto-fit/
 *  grid-column:span 2;
 
 Ik heb een opfrisser gehad wat betreft:
@@ -21,6 +21,21 @@ Ik heb een opfrisser gehad wat betreft:
 * grid-column-start:
 * grid-template-columns: **repeat**(2, 18em);
 * grid-row-start
+
+### Links
+* Alles over grid: https://css-tricks.com/snippets/css/complete-guide-grid (CSS tricks)
+* Leer grid van Wes Bos (videos): https://cssgrid.io/ (Wes Bos)
+* CSS grid generator: https://cssgrid-generator.netlify.app/ (Sarah Drasner)
+* CSS grid autofit: https://css-tricks.com/auto-sizing-columns-css-grid-auto-fill-vs-auto-fit/ (CSS tricks)
+
+### Slides van de presentatie
+<img width="560" alt="Scherm­afbeelding 2023-10-30 om 16 30 03" src="https://github.com/Maaike0904/css-challenges/assets/112861144/660ea3b9-2851-42d0-abfa-8bcfd98dc574">
+<img width="543" alt="Scherm­afbeelding 2023-10-30 om 16 30 13" src="https://github.com/Maaike0904/css-challenges/assets/112861144/6f8da213-5d87-4598-94f6-15846d6320ac">
+<img width="557" alt="Scherm­afbeelding 2023-10-30 om 16 31 11" src="https://github.com/Maaike0904/css-challenges/assets/112861144/f0bb7812-ab9b-474c-81cc-894208ee3a95">
+<img width="557" alt="Scherm­afbeelding 2023-10-30 om 16 31 19" src="https://github.com/Maaike0904/css-challenges/assets/112861144/87ec2cdd-7b12-4fe0-b5c7-f9c864791a3c">
+
+Mobile first voorbeeld: https://codepen.io/shooft/pen/JjwoGJB (CodePen)
+Responsive met grid-template-areas voorbeeld: https://codepen.io/shooft/pen/zYyWjaJ (CodePen)
 
 ## Challenge 2 - Gradients
 Met de 2e CSS challenge hebben we vlaggen gemaakt met CSS gradients. Hierin hebben we gespeeld met linear gradients, radial gradients en conic gradients. Daarnaast hebben we ook geëxperimenteerd met kleuren in oklch.
