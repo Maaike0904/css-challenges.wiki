@@ -64,7 +64,7 @@ Wat ik nieuw heb geleerd:
 		radial-gradient(
 		var(--rood)30%,
 		var(--wit)30%
-		)
+		) > Hier heb ik deze site bij gebruikt: https://www.toptal.com/designers/htmlarrows/symbols/
 
 Ik heb een opfrisser gehad wat betreft:
 * Oklch kleuren
@@ -75,4 +75,13 @@ Ik heb een opfrisser gehad wat betreft:
 * https://projects.verou.me/css3patterns/ CSS patronen gallerij van Lea Verou die je kunt kopieren en plakken.
 * https://css-pattern.com/ CSS patronen van Afif Temani
 * https://cssgradient.io/ Gradient generator
+
+### Slides van de pr
+<img width="570" alt="Scherm­afbeelding 2023-10-30 om 16 36 24" src="https://github.com/Maaike0904/css-challenges/assets/112861144/38685b9e-dc51-4db3-88f9-917b4a3587b6">
+<img width="574" alt="Scherm­afbeelding 2023-10-30 om 16 36 42" src="https://github.com/Maaike0904/css-challenges/assets/112861144/3f73610a-f241-44ee-ab33-b5494f04d744">
+<img width="572" alt="Scherm­afbeelding 2023-10-30 om 16 36 57" src="https://github.com/Maaike0904/css-challenges/assets/112861144/aa8d9b96-a39e-4036-921e-2b812e189348">
+<img width="572" alt="Scherm­afbeelding 2023-10-30 om 16 37 06" src="https://github.com/Maaike0904/css-challenges/assets/112861144/57cfd7d7-60ec-4fc9-8617-ca75836c53a1">
+<img width="572" alt="Scherm­afbeelding 2023-10-30 om 16 37 13" src="https://github.com/Maaike0904/css-challenges/assets/112861144/cd8fbbc2-94ff-4a4f-beea-81f9a30e7d90">
+esentaties
+
 
